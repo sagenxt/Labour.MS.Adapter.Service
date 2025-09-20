@@ -26,10 +26,10 @@ builder.Services.AddCors(options =>
     });
 });
 
-builder.WebHost.ConfigureKestrel(serverOptions =>
-{
-    serverOptions.ListenLocalhost(5001); // change from 5000 to 5001
-});
+//builder.WebHost.ConfigureKestrel(serverOptions =>
+//{
+//    serverOptions.ListenLocalhost(5001); // change from 5000 to 5001
+//});
 
 // Bind Kestrel configuration from appsettings.json
 builder.WebHost.ConfigureKestrel(options =>
