@@ -25,4 +25,8 @@
     <ProjectReference Include="..\Labour.MS.Adapter.Utility\Labour.MS.Adapter.Utility.csproj" />
   </ItemGroup>
 
+  <ItemGroup>
+    <Folder Include="Certificate\" />
+  </ItemGroup>
+
 </Project>
